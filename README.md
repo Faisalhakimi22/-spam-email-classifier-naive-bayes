@@ -1,6 +1,6 @@
-# 📧 Spam Email Classifier - Naive Bayes
-
 <div align="center">
+
+# Spam Email Classifier - Naive Bayes
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
